@@ -1,34 +1,52 @@
 # Redes de Computadores
 
-A rede da Taza&Casa foi planejada para conectar a matriz e as duas filiais, permitindo a comunicação entre os setores e o acesso aos serviços da empresa.
+O projeto de redes da Taza&Casa contempla a comunicação entre a matriz em São Paulo e as filiais de Taboão da Serra e Embu das Artes.
 
-## Plantas e topologia
+## Infraestrutura proposta
 
-Foram elaboradas três plantas para representar os setores, computadores, impressoras, pontos de rede, racks e access points.
+- 3 roteadores com firewall e VPN.
+- 3 switches gerenciáveis.
+- 4 access points Wi-Fi 6.
+- 40 pontos de rede nos ambientes.
+- Cabeamento Cat6.
+- 80 portas de switch, sendo 44 utilizadas e 36 disponíveis.
 
-A topologia apresenta os equipamentos e as conexões entre as unidades.
+## Segmentação
 
-## Infraestrutura
+- VLAN 10: Administração.
+- VLAN 20: Vendas e operação.
+- VLAN 30: Servidores.
+- VLAN 40: Wi-Fi corporativo.
+- VLAN 50: Visitantes.
+- VLAN 60: IoT.
+- VLAN 70: TI e gerenciamento.
 
-- Cabeamento de rede Cat6.
-- Switches gerenciáveis.
-- Roteadores com firewall integrado.
-- Wi-Fi corporativo e para visitantes.
-- Separação da rede por VLANs.
-- Distribuição de endereços IP por DHCP.
+## Plantas e topologias
 
-## Dimensionamento
+- [Plantas editáveis](plantas.drawio)
+- [Planta da matriz](planta-matriz.png)
+- [Planta de Taboão](planta-taboao.png)
+- [Planta de Embu](planta-embu.png)
+- [Topologia física](topologia-de-rede.png)
+- [Topologia física editável](topologia-de-rede.drawio)
+- [Topologia lógica](topologia-logica.png)
+- [Topologia lógica editável](topologia-logica.drawio)
 
-| Unidade | Portas utilizadas | Portas livres |
-|---|---:|---:|
-| Matriz | 26 | 22 |
-| Taboão da Serra | 9 | 7 |
-| Embu das Artes | 9 | 7 |
+## Planejamento
 
-O planejamento considera a quantidade atual de equipamentos e a possibilidade de crescimento da empresa.
+- [Plano IPv4](plano-ipv4.xlsx)
+- [VLANs e acessos](vlans-e-acessos.xlsx)
+- [Inventário e dimensionamento](inventario-e-dimensionamento.xlsx)
+- [Orçamento](orcamento.xlsx)
 
-## Arquivos
+## Simulação e validação
 
-Nesta pasta estão as plantas, a topologia e a planilha de endereçamento e dimensionamento da rede.
+- [Cisco Packet Tracer](topologia.pkt)
+- [Testes e validação](testes-e-validacao.pdf)
+- [Evidências](../evidencias/)
 
-O arquivo do Cisco Packet Tracer representa uma simulação simplificada, realizada para verificar a comunicação entre as unidades.
+A simulação demonstrou a comunicação entre unidades, o funcionamento das VPNs e o bloqueio de acesso dos visitantes ao servidor.
+
+O ambiente simulado representa uma versão simplificada da infraestrutura proposta. A VLAN 70 e os equipamentos Wi-Fi fazem parte do planejamento de implantação.
+
+O orçamento estimado de rede, cabeamento e energia é de R$ 33.861,81, já incluído no orçamento geral do projeto.
