@@ -1,32 +1,62 @@
-# Monitoramento de temperatura
+# Monitoramento da temperatura da sala de servidores
 
-Escolhi o monitoramento de temperatura da sala de servidores da Taza&Casa para identificar possíveis situações de aquecimento dos equipamentos.
+## Objetivo
 
-## Componentes
+Desenvolver um protótipo de monitoramento de temperatura para a sala de servidores da matriz da Taza&Casa, utilizando Arduino Uno e um sensor TMP36.
 
-| Componente | Quantidade | Pino | Função |
-|---|---:|---|---|
-| Arduino Uno R3 | 1 | - | Controlar o circuito |
-| Protoboard | 1 | - | Organizar as ligações |
-| TMP36 | 1 | A0, 5V e GND | Medir a temperatura |
-| LED verde | 1 | D8 | Temperatura normal |
-| LED amarelo | 1 | D9 | Temperatura elevada |
-| LED vermelho | 1 | D10 | Temperatura crítica |
-| Resistor de 220 ohms | 3 | - | Limitar a corrente |
-| Fios jumper | Conforme necessário | - | Conectar os componentes |
+## Justificativa
+
+Os servidores produzem calor durante seu funcionamento. Temperaturas elevadas podem comprometer o desempenho dos equipamentos e provocar falhas ou interrupções nos serviços da empresa.
+
+O protótipo apresenta alertas visuais para auxiliar a equipe de TI na identificação de temperaturas elevadas.
+
+## Componentes utilizados
+
+- 1 Arduino Uno R3.
+- 1 protoboard.
+- 1 sensor de temperatura TMP36.
+- 1 LED verde.
+- 1 LED amarelo.
+- 1 LED vermelho.
+- 3 resistores de 220 ohms.
+- Fios de conexão.
+
+## Ligações do circuito
+
+- Alimentação de 5V pelo trilho positivo da protoboard.
+- GND pelo trilho negativo da protoboard.
+- Sensor TMP36 conectado ao pino analógico A0.
+- LED verde conectado ao pino digital D8.
+- LED amarelo conectado ao pino digital D9.
+- LED vermelho conectado ao pino digital D10.
+- Resistores ligados em série entre os catodos dos LEDs e o GND.
 
 ## Funcionamento
 
-O Arduino recebe a leitura do sensor TMP36 e converte o valor em graus Celsius.
+O Arduino realiza a leitura do sensor e converte o valor analógico em temperatura.
 
-- Abaixo de 28 °C: LED verde.
-- De 28 °C até menos de 32 °C: LED amarelo.
-- A partir de 32 °C: LED vermelho.
+De acordo com a temperatura medida, um dos LEDs é acionado:
 
-A temperatura calculada também é exibida no Monitor Serial. Apenas um LED permanece aceso em cada faixa.
+- Verde: abaixo de 28 °C.
+- Amarelo: de 28 °C até menos de 32 °C.
+- Vermelho: a partir de 32 °C.
 
-## Conclusão
+O Monitor Serial apresenta a temperatura medida e a mensagem correspondente a cada situação.
 
-Durante os três testes realizados no Tinkercad, os LEDs acenderam de acordo com as faixas de temperatura esperadas.
+## Montagem
 
-O circuito pode ajudar a equipe de TI a identificar situações de aquecimento na sala de servidores.
+![Circuito definitivo](circuito.png)
+
+## Validação
+
+Foram realizados três testes no Tinkercad, comprovando o funcionamento dos LEDs e do Monitor Serial.
+
+Os resultados estão disponíveis no arquivo [testes.md](testes.md).
+
+## Integração com a empresa
+
+O protótipo complementa o planejamento da infraestrutura computacional da Taza&Casa, auxiliando na proteção dos equipamentos da sala de servidores.
+
+O projeto funciona de maneira independente, sem integração direta com a rede corporativa ou com o ERP.
+
+Trata-se de um protótipo acadêmico desenvolvido e validado em ambiente simulado.
