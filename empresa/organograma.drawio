@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0">
+  <diagram id="tazacasa-org" name="Organograma">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Taza&amp;amp;Casa — Organograma" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontFamily=Arial;fontColor=#202b38;" vertex="1" parent="1">
+          <mxGeometry x="120" y="35" width="920" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;b&gt;Taza&amp;amp;Casa&lt;/b&gt;&lt;br&gt;50 funcionários" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#24476a;strokeColor=#24476a;fontColor=#ffffff;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="455" y="95" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="u0" value="&lt;b&gt;Matriz — São Paulo&lt;/b&gt;&lt;br&gt;30 funcionários" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#dbe8f3;strokeColor=#6485a3;fontColor=#20374f;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="115" y="220" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#687684;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="main" target="u0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="185" />
+              <mxPoint x="240" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_0" value="Administração — 5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="315" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="336" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_1" value="Financeiro — 4" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="373" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="394" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_2" value="Comercial — 6" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="431" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_3" value="TI — 3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="489" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_4" value="Estoque — 7" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="547" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="568" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s0_5" value="Expedição — 5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="150" y="605" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es0_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u0" target="s0_5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="626" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u1" value="&lt;b&gt;Filial — Taboão da Serra&lt;/b&gt;&lt;br&gt;10 funcionários" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#dbe8f3;strokeColor=#6485a3;fontColor=#20374f;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="435" y="220" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#687684;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="main" target="u1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="185" />
+              <mxPoint x="560" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_0" value="Administração — 2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="470" y="315" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es1_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u1" target="s1_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="336" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_1" value="Comercial e vendas — 5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="470" y="373" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es1_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u1" target="s1_1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="394" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_2" value="Estoque — 3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="470" y="431" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es1_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u1" target="s1_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u2" value="&lt;b&gt;Filial — Embu das Artes&lt;/b&gt;&lt;br&gt;10 funcionários" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#dbe8f3;strokeColor=#6485a3;fontColor=#20374f;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="755" y="220" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#687684;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="main" target="u2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="185" />
+              <mxPoint x="880" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_0" value="Administração — 2" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="790" y="315" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u2" target="s2_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="336" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_1" value="Comercial e vendas — 5" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="790" y="373" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u2" target="s2_1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="394" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_2" value="Estoque — 3" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#9aabb9;fontColor=#202b38;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="790" y="431" width="215" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="es2_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#8b99a6;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="u2" target="s2_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
