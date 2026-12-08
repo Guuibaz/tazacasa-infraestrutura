@@ -1,39 +1,40 @@
 # Sistemas Operacionais
 
-Para os computadores da Taza&Casa, escolhemos o Windows 11 Pro por ser um sistema de fácil utilização e compatível com os programas utilizados nas atividades da empresa.
+Esta etapa apresenta os sistemas operacionais, serviços, permissões e medidas de segurança planejados para a infraestrutura da Taza&Casa.
 
-Para o servidor central, escolhemos o Windows Server 2025 Standard, que será responsável pelo gerenciamento dos usuários, arquivos e permissões de acesso.
+## Sistemas utilizados
 
-## Distribuição dos sistemas
+- Windows 11 Pro 25H2 de 64 bits nas 39 estações.
+- Windows Server 2025 Standard no servidor central.
+- Hyper-V para virtualização dos serviços internos.
+- ERP em nuvem.
 
-| Sistema operacional | Quantidade |
-|---|---:|
-| Windows 11 Pro | 39 |
-| Windows Server 2025 Standard | 1 |
+## Serviços
 
-## Serviços do servidor
+- Active Directory e DNS.
+- DHCP nos roteadores.
+- Compartilhamento de arquivos e impressão.
+- Backup e monitoramento.
 
-- Active Directory para gerenciamento de usuários.
-- DNS para identificação dos equipamentos na rede.
-- Compartilhamento de arquivos entre os setores.
-- Controle de permissões de acesso.
-- Backup dos arquivos da empresa.
+## Segurança e recuperação
 
-## Segurança
+O projeto prevê contas individuais, permissões por setor, atualizações periódicas, antivírus, firewall e criptografia.
 
-Para proteger as informações da empresa, propomos algumas medidas:
+Os backups seguem a estratégia 3-2-1, com cópias diárias, retenção de 30 dias e testes mensais de recuperação previstos.
 
-- Utilização de contas individuais.
-- Senhas de acesso.
-- Antivírus e firewall.
-- Atualizações dos sistemas.
-- Backup diário dos arquivos.
-- Permissões de acordo com o setor de cada funcionário.
+## Arquivos
 
-## Sistema ERP
+- [Matriz de sistemas](matriz-de-sistemas.xlsx)
+- [Catálogo de serviços](catalogo-de-servicos.xlsx)
+- [Diagrama de serviços editável](servicos.drawio)
+- [Imagem do diagrama](servicos.png)
+- [Usuários, grupos e permissões](usuarios-grupos-permissoes.xlsx)
+- [Operação e segurança - PDF](operacao-e-seguranca.pdf)
+- [Operação e segurança - Word](operacao-e-seguranca.docx)
+- [Backup, recuperação e licenças](backup-recuperacao-licencas.xlsx)
 
-A empresa utilizará um ERP em nuvem para controlar as vendas, os estoques e o financeiro das três unidades.
+## Licenciamento
 
-A escolha dos sistemas operacionais busca facilitar o uso dos computadores, a manutenção dos equipamentos e a segurança das informações.
+São previstas 39 licenças Windows 11 Pro, uma licença Windows Server Standard para 16 núcleos e 50 CALs de usuário.
 
-Os sistemas e serviços apresentados fazem parte da proposta de implantação da empresa.
+O investimento estimado em licenças é de R$ 75.674,30, sujeito à confirmação das cotações.
