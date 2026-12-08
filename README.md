@@ -1,41 +1,36 @@
-# Sistemas Operacionais
+# Projeto de Infraestrutura Computacional - Taza&Casa
 
-Para os computadores da Taza&Casa, escolhi o Windows 11 Pro 25H2 de 64 bits. Para o servidor central, escolhi o Windows Server 2025 Standard.
+## Apresentação
 
-## Virtualização
+A Taza&Casa atua no comércio de produtos para casa, cozinha, decoração e organização.
 
-O servidor utilizará o Hyper-V para executar duas máquinas virtuais, separando os serviços de autenticação dos serviços de arquivos e impressão.
+Neste projeto, considerei um cenário de expansão da empresa, com uma matriz e duas filiais, totalizando 50 funcionários.
 
-## Segurança
+- Matriz em São Paulo: 30 funcionários.
+- Filial em Taboão da Serra: 10 funcionários.
+- Filial em Embu das Artes: 10 funcionários.
 
-- Contas individuais para os funcionários.
-- Permissões de acordo com cada departamento.
-- Antivírus e firewall ativos.
-- Atualizações mensais e correções críticas quando necessárias.
-- Criptografia dos discos com BitLocker.
-- Registro de acessos e falhas do sistema.
-- Bloqueio das contas de funcionários desligados.
+## Disciplinas
 
-## Backup e recuperação
+- Arquitetura Computacional: escolha dos equipamentos, compatibilidade e orçamento.
+- Sistemas Operacionais: sistemas, serviços, permissões, segurança e backup.
+- Redes de Computadores: plantas, topologia, endereçamento IP e dimensionamento.
+- IoT: monitoramento da temperatura da sala de servidores.
 
-Os arquivos serão copiados diariamente para um armazenamento separado do servidor, com uma segunda cópia em nuvem.
+## Organização dos arquivos
 
-- Frequência: diária.
-- Retenção: 30 dias.
-- Teste de restauração: mensal.
-- RPO: até 24 horas de dados perdidos.
-- RTO: objetivo de recuperação em até 8 horas.
+- [Empresa](empresa/)
+- [Arquitetura Computacional](arquitetura/)
+- [Sistemas Operacionais](sistemas-operacionais/)
+- [Redes de Computadores](redes/)
+- [Internet das Coisas](iot/)
+- [Evidências](evidencias/)
+- [Referências](referencias/)
 
-O RAID 10 ajuda a proteger contra falhas de discos, mas não substitui o backup.
+## Tinkercad
 
-## Licenciamento
+https://www.tinkercad.com/things/e9pheVE3Zqk-dazzling-jaiks-uusam
 
-- 39 licenças do Windows 11 Pro.
-- Windows Server 2025 Standard com licenciamento dos núcleos físicos.
-- 50 licenças de acesso por usuário (CALs).
+## Objetivo
 
-## Referência
-
-https://www.microsoft.com/licensing/guidance/Windows-Server-2025
-
-As configurações apresentadas fazem parte da proposta de implantação da empresa.
+Planejar uma infraestrutura computacional que atenda às necessidades da empresa, considerando os equipamentos, sistemas, comunicação entre as unidades, segurança e custos.
