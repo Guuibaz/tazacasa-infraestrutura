@@ -1,24 +1,40 @@
-# Sobre a Taza&Casa
+# Taza&Casa
 
-A Taza&Casa é uma empresa do ramo de produtos para casa, cozinha, decoração e organização.
+A Taza&Casa atua no comércio de produtos para casa, cozinha, decoração e organização.
 
-Para o desenvolvimento deste trabalho, consideramos um cenário de expansão da empresa, com uma matriz e duas filiais.
+Para este projeto, considerei um cenário de expansão da empresa, com uma matriz e duas filiais, totalizando 50 funcionários.
 
-## Estrutura da empresa
+## Distribuição dos funcionários
 
-| Unidade | Funcionários |
-|---|---:|
-| Matriz - São Paulo | 30 |
-| Filial - Taboão da Serra | 10 |
-| Filial - Embu das Artes | 10 |
-| Total | 50 |
+| Departamento | Matriz | Taboão | Embu |
+|---|---:|---:|---:|
+| Administração | 5 | 2 | 2 |
+| Financeiro | 4 | 0 | 0 |
+| Comercial e vendas | 6 | 5 | 5 |
+| TI | 3 | 0 | 0 |
+| Estoque | 7 | 3 | 3 |
+| Expedição | 5 | 0 | 0 |
+| Total | 30 | 10 | 10 |
 
-A matriz será responsável pela administração, financeiro, tecnologia, estoque principal e distribuição de produtos.
+## Localização e horário de funcionamento
 
-As filiais serão responsáveis pelas vendas, atendimento ao cliente e controle dos estoques locais.
+- Matriz - São Paulo: segunda a sexta, das 8h às 18h.
+- Filial 1 - Taboão da Serra: segunda a sábado, das 9h às 18h.
+- Filial 2 - Embu das Artes: segunda a sábado, das 9h às 18h.
 
-## Necessidades da empresa
+## Atividades dos setores
 
-Com a expansão, será necessário investir em computadores, equipamentos de rede, sistemas operacionais e segurança da informação.
+- Administração: organização e gestão da empresa.
+- Financeiro: pagamentos e controle financeiro.
+- Comercial: vendas e atendimento aos clientes.
+- TI: manutenção dos equipamentos e sistemas.
+- Estoque: recebimento e controle de mercadorias.
+- Expedição: separação e envio dos pedidos.
 
-Também será utilizado um sistema ERP em nuvem para auxiliar no controle de vendas, estoque e financeiro, permitindo que as unidades compartilhem informações.
+## Uso da tecnologia
+
+A empresa utilizará computadores, impressoras, internet, Wi-Fi e um sistema ERP em nuvem para controlar as vendas, os estoques e o financeiro.
+
+O servidor ficará localizado na matriz e será utilizado para gerenciamento de usuários e compartilhamento de arquivos.
+
+Na sala de servidores será utilizado um protótipo de monitoramento de temperatura, desenvolvido no Tinkercad.
