@@ -1,30 +1,22 @@
 # Internet das Coisas (IoT)
 
-O projeto tem como objetivo monitorar a temperatura da sala de servidores da Taza&Casa, utilizando um circuito desenvolvido no Tinkercad.
+O projeto consiste no monitoramento da temperatura da sala de servidores da Taza&Casa.
 
-## Componentes utilizados
-
-- Arduino Uno R3
-- Protoboard
-- Sensor TMP36
-- LED verde, amarelo e vermelho
-- 3 resistores de 220 ohms
-- Fios de conexão
+O circuito foi desenvolvido no Tinkercad utilizando um Arduino Uno, um sensor TMP36 e três LEDs para indicar as condições de temperatura.
 
 ## Funcionamento
 
-O sensor mede a temperatura do ambiente e o Arduino acende um LED de acordo com a temperatura identificada.
+- Abaixo de 28 °C: LED verde.
+- De 28 °C até menos de 32 °C: LED amarelo.
+- A partir de 32 °C: LED vermelho.
 
-## Testes realizados
+## Arquivos
 
-| Temperatura | Resultado |
-|---|---|
-| 20 °C | LED verde |
-| 27 °C | LED amarelo |
-| 32 °C | LED vermelho |
+- [Descrição do projeto](descricao-do-projeto.md)
+- [Imagem do circuito](circuito.png)
+- [Código Arduino](codigo.ino)
+- [Resultados dos testes](testes.md)
 
-O circuito funciona como um aviso visual para identificar o aquecimento da sala de servidores.
-
-## Link do Tinkercad
+## Simulação no Tinkercad
 
 https://www.tinkercad.com/things/e9pheVE3Zqk-dazzling-jaiks-uusam
