@@ -1,20 +1,30 @@
-# Evidências do Projeto
+# Evidências do projeto
 
-Nesta pasta estão as imagens dos testes realizados durante o desenvolvimento do trabalho.
+Esta pasta reúne as capturas dos testes realizados no Cisco Packet Tracer durante o desenvolvimento do projeto Taza&Casa.
 
-## Redes de Computadores
+## Comunicação com o servidor
 
-- Topologia da rede.
-- Testes de comunicação entre as unidades.
-- Acesso ao servidor central.
-- Testes das VPNs.
-- Bloqueio de acesso dos visitantes.
+- [Teste da matriz](teste_matriz_servidor.png)
+- [Teste do financeiro](teste_financeiro_servidor.png)
+- [Teste de vendas](teste_vendas_servidor.png)
+- [Teste da filial de Embu](teste_embu_servidor_matriz.png)
 
-## Internet das Coisas (IoT)
+## VLANs e segurança
 
-- Montagem do circuito no Tinkercad.
-- Teste de temperatura normal.
-- Teste de temperatura elevada.
-- Teste de temperatura crítica.
+- [VLANs de Taboão](teste_taboao_vlan.png)
+- [VLANs de Embu](teste_embu_vlan.png)
+- [Bloqueio de visitantes](teste_bloqueio_visitantes.png)
 
-As imagens foram registradas durante as simulações realizadas.
+## VPN entre unidades
+
+- [VPN Matriz - Taboão](teste_vpn_taboao.png)
+- [VPN Matriz - Embu](teste_vpn_embu.png)
+
+## Topologia e validação
+
+- [Topologia da simulação](topologia_final_tazacasa.png)
+- [Documento de testes e validação](../redes/testes-e-validacao.pdf)
+
+## Internet das Coisas
+
+As evidências do circuito e dos testes de temperatura estão disponíveis na [pasta IoT](../iot/).
