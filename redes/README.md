@@ -1,26 +1,34 @@
 # Redes de Computadores
 
-Para a comunicação entre a matriz e as duas filiais da Taza&Casa, desenvolvemos uma simulação de rede utilizando o Cisco Packet Tracer.
+A rede da Taza&Casa foi planejada para conectar a matriz e as duas filiais, permitindo a comunicação entre os setores e o acesso aos serviços da empresa.
 
-A rede foi organizada utilizando roteadores, switches e VLANs para separar os setores da empresa.
+## Plantas e topologia
 
-## Configuração da rede
+Foram elaboradas três plantas para representar os setores, computadores, impressoras, pontos de rede, racks e access points.
 
-- VLAN 10 - Administração
-- VLAN 20 - Vendas
-- VLAN 30 - Servidores
-- VLAN 40 - Wi-Fi corporativo
-- VLAN 50 - Visitantes
-- VLAN 60 - IoT
+A topologia apresenta os equipamentos e as conexões entre as unidades.
 
-Utilizamos DHCP para a distribuição automática de endereços IP e VPN IPsec com criptografia AES-256 para a comunicação entre a matriz e cada filial.
+## Infraestrutura
 
-## Testes realizados
+- Cabeamento de rede Cat6.
+- Switches gerenciáveis.
+- Roteadores com firewall integrado.
+- Wi-Fi corporativo e para visitantes.
+- Separação da rede por VLANs.
+- Distribuição de endereços IP por DHCP.
 
-- Comunicação entre as unidades.
-- Acesso ao servidor central.
-- Funcionamento das VPNs.
-- Distribuição automática de endereços IP.
-- Bloqueio do acesso dos visitantes ao servidor central.
+## Dimensionamento
 
-Os testes realizados apresentaram os resultados esperados dentro da simulação.
+| Unidade | Portas utilizadas | Portas livres |
+|---|---:|---:|
+| Matriz | 26 | 22 |
+| Taboão da Serra | 9 | 7 |
+| Embu das Artes | 9 | 7 |
+
+O planejamento considera a quantidade atual de equipamentos e a possibilidade de crescimento da empresa.
+
+## Arquivos
+
+Nesta pasta estão as plantas, a topologia e a planilha de endereçamento e dimensionamento da rede.
+
+O arquivo do Cisco Packet Tracer representa uma simulação simplificada, realizada para verificar a comunicação entre as unidades.
