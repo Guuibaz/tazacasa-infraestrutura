@@ -1,22 +1,44 @@
-# Internet das Coisas (IoT)
+# Internet das Coisas - IoT
 
-O projeto consiste no monitoramento da temperatura da sala de servidores da Taza&Casa.
+## Apresentação
 
-O circuito foi desenvolvido no Tinkercad utilizando um Arduino Uno, um sensor TMP36 e três LEDs para indicar as condições de temperatura.
+O projeto consiste em um protótipo de monitoramento da temperatura da sala de servidores da matriz da Taza&Casa.
+
+Foi desenvolvido no Tinkercad utilizando Arduino Uno R3, sensor TMP36, protoboard, três LEDs e três resistores de 220 ohms.
 
 ## Funcionamento
 
-- Abaixo de 28 °C: LED verde.
-- De 28 °C até menos de 32 °C: LED amarelo.
-- A partir de 32 °C: LED vermelho.
+| Temperatura medida | LED | Situação |
+|---|---|---|
+| Abaixo de 28 °C | Verde | Normal |
+| De 28 °C até menos de 32 °C | Amarelo | Atenção |
+| A partir de 32 °C | Vermelho | Crítica |
 
-## Arquivos
+## Circuito definitivo
+
+![Montagem do circuito](circuito.png)
+
+## Arquivos do projeto
 
 - [Descrição do projeto](descricao-do-projeto.md)
-- [Imagem do circuito](circuito.png)
 - [Código Arduino](codigo.ino)
-- [Resultados dos testes](testes.md)
+- [Circuito](circuito.png)
+- [Documentação dos testes](testes.md)
 
-## Simulação no Tinkercad
+## Evidências dos testes
 
-https://www.tinkercad.com/things/e9pheVE3Zqk-dazzling-jaiks-uusam
+- [Temperatura normal](teste_normal.png)
+- [Temperatura de atenção](teste_atencao.png)
+- [Temperatura crítica](teste_critico.png)
+
+Os três testes apresentaram os resultados esperados, com o acionamento correto dos LEDs e das mensagens no Monitor Serial.
+
+## Simulação
+
+[Acessar o projeto no Tinkercad](https://www.tinkercad.com/things/e9pheVE3Zqk-dazzling-jaiks-uusam)
+
+## Conclusão
+
+O protótipo funciona de maneira independente e representa uma solução introdutória de monitoramento ambiental para auxiliar a equipe de TI.
+
+A montagem e os testes foram realizados em ambiente simulado.
