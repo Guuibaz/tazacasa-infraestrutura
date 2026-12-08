@@ -1,51 +1,41 @@
-# Projeto de Infraestrutura Computacional - Taza&Casa
+# Sistemas Operacionais
 
-## Sobre o projeto
+Para os computadores da Taza&Casa, escolhi o Windows 11 Pro 25H2 de 64 bits. Para o servidor central, escolhi o Windows Server 2025 Standard.
 
-Neste trabalho, escolhemos a Taza&Casa, uma empresa do ramo de produtos para casa, cozinha, decoração e organização.
+## Virtualização
 
-Nossa proposta foi desenvolver uma infraestrutura computacional pensando em uma possível expansão da empresa, considerando três unidades:
+O servidor utilizará o Hyper-V para executar duas máquinas virtuais, separando os serviços de autenticação dos serviços de arquivos e impressão.
 
-- Matriz em São Paulo - 30 funcionários;
-- Filial em Taboão da Serra - 10 funcionários;
-- Filial em Embu das Artes - 10 funcionários.
+## Segurança
 
-## Desenvolvimento
+- Contas individuais para os funcionários.
+- Permissões de acordo com cada departamento.
+- Antivírus e firewall ativos.
+- Atualizações mensais e correções críticas quando necessárias.
+- Criptografia dos discos com BitLocker.
+- Registro de acessos e falhas do sistema.
+- Bloqueio das contas de funcionários desligados.
 
-Para atender às necessidades da empresa, planejamos a distribuição dos computadores, a escolha dos sistemas operacionais, os equipamentos de rede e os custos envolvidos.
+## Backup e recuperação
 
-Utilizamos o Cisco Packet Tracer para montar e simular a comunicação entre as unidades. Também realizamos testes de conexão, segurança e acesso ao servidor central.
+Os arquivos serão copiados diariamente para um armazenamento separado do servidor, com uma segunda cópia em nuvem.
 
-Na parte de IoT, desenvolvemos um circuito no Tinkercad utilizando Arduino, um sensor de temperatura e três LEDs para representar diferentes condições de temperatura no estoque.
+- Frequência: diária.
+- Retenção: 30 dias.
+- Teste de restauração: mensal.
+- RPO: até 24 horas de dados perdidos.
+- RTO: objetivo de recuperação em até 8 horas.
 
-## Disciplinas envolvidas
+O RAID 10 ajuda a proteger contra falhas de discos, mas não substitui o backup.
 
-- Arquitetura Computacional
-- Sistemas Operacionais
-- Redes de Computadores
-- Internet das Coisas (IoT)
+## Licenciamento
 
-## Ferramentas utilizadas
+- 39 licenças do Windows 11 Pro.
+- Windows Server 2025 Standard com licenciamento dos núcleos físicos.
+- 50 licenças de acesso por usuário (CALs).
 
-- Cisco Packet Tracer
-- Tinkercad
-- Microsoft Excel
-- GitHub
+## Referência
 
-## Organização dos arquivos
+https://www.microsoft.com/licensing/guidance/Windows-Server-2025
 
-- empresa/ - Apresentação da empresa.
-- arquitetura/ - Equipamentos e orçamento.
-- sistemas-operacionais/ - Sistemas escolhidos.
-- redes/ - Simulação da rede.
-- iot/ - Circuito e código Arduino.
-- evidencias/ - Imagens dos testes realizados.
-- referencias/ - Fontes de pesquisa.
-
-## Simulação no Tinkercad
-
-https://www.tinkercad.com/things/e9pheVE3Zqk-dazzling-jaiks-uusam
-
-## Considerações finais
-
-Com este trabalho, buscamos colocar em prática os conhecimentos adquiridos durante as aulas, desenvolvendo uma proposta de infraestrutura que atenda às necessidades da empresa, considerando segurança, organização e custo-benefício.
+As configurações apresentadas fazem parte da proposta de implantação da empresa.
